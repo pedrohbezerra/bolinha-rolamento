@@ -1,0 +1,7 @@
+# Gerados pelo build
+build/
+DerivedData/
+# Projeto do Xcode é gerado pelo XcodeGen a partir de project.yml
+Bolinha.xcodeproj/
+xcuserdata/
+.DS_Store
